@@ -1,0 +1,7 @@
+Manifest-Version: 1.0
+Specification-Title: originscommands
+Specification-Vendor: Parrot
+Specification-Version: 1
+Implementation-Title: OriginsCommands
+Implementation-Version: 1.0.0
+

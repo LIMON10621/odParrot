@@ -46,8 +46,16 @@ public final class ConfigManager {
         return "{\n" +
             "  \"enabled\": true,\n" +
             "  \"delaySeconds\": 30,\n" +
-            "  \"origins\": {\n" +
-            "    \"origins:human\": { \"commands\": [\"give {player} minecraft:bread 3\"] },\n" +
+            "  \"origins\": {\n" + 
+            "\"gh_classes:berserker\": { \"commands\": [\"give {player} epicfight skill add TomasGabrio passive1 dualaxes:dualaxe 3\"] },\n" +
+            "\"gh_classes:healer\": { \"commands\": [\"give {player} epicfight skill add TomasGabrio guard efs_iss:mana_shield 3\"] },\n" +
+            "\"gh_classes:hunter\": { \"commands\": [\"give {player} epicfight skill add TomasGabrio guard efs_iss:mana_shield 3\"] },\n" +
+            "\"gh_classes:mage_ender\": { \"commands\": [\"give {player} epicfight skill add TomasGabrio guard efs_iss:mana_shield 3\"] },\n" +
+            "\"gh_classes:mage_evoker\": { \"commands\": [\"give {player} epicfight skill add TomasGabrio guard efs_iss:mana_shield 3\"] },\n" +
+            "\"gh_classes:mage_fire\": { \"commands\": [\"give {player} epicfight skill add TomasGabrio guard efs_iss:mana_shield 3\"] },\n" +
+            "\"gh_classes:mage_frost\": { \"commands\": [\"give {player} epicfight skill add TomasGabrio guard efs_iss:mana_shield 3\"] },\n" +
+            "\"gh_classes:mage_nature\": { \"commands\": [\"give {player} epicfight skill add TomasGabrio guard efs_iss:mana_shield 3\"] },\n" +
+            "    \"gh_classes:mage_lightning\": { \"commands\": [\"give {player} epicfight skill add TomasGabrio guard efs_iss:mana_shield 3\"] },\n" +
             "    \"origins:elytrian\": { \"commands\": [\"effect give {player} minecraft:slow_falling 120 0\"] }\n" +
             "  }\n" +
             "}\n";
