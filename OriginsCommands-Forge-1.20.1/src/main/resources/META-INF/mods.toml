@@ -18,3 +18,9 @@ mandatory=true
 versionRange="[1.20.1,1.20.2)"
 ordering="NONE"
 side="BOTH"
+[[dependencies.originscommands]]
+modId="origins"
+mandatory=true
+versionRange="[1.20.1-1.10.0.9,)"
+ordering="AFTER"
+side="BOTH"

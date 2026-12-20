@@ -1,0 +1,121 @@
+{
+  "replace": true,
+  "order": 1,
+  "enabled": true,
+  "auto_choose": false,
+  "allow_random": false,
+  "allow_random_unchoosable": false,
+  "origins": [
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "origins:origin",
+        "origin": "triavixlandorigins:human"
+      },
+      "origins": ["classes:hunter", "classes:rogue", "classes:warrior"]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "origins:origin",
+        "origin": "triavixlandorigins:wood_elf"
+      },
+      "origins": ["classes:hunter"]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "origins:origin",
+        "origin": "origins:arachnid"
+      },
+      "origins": ["classes:warrior", "classes:rogue"]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "origins:origin",
+        "origin": "origins:shulk"
+      },
+      "origins": ["classes:warrior", "classes:mage_ender"]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "origins:origin",
+        "origin": "origins:enderian"
+      },
+      "origins": ["classes:warrior", "classes:mage_ender", "classes:hunter"]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "origins:origin",
+        "origin": "origins:merling"
+      },
+      "origins": ["classes:warrior"]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "origins:origin",
+        "origin": "origins:blazeborn"
+      },
+      "origins": ["classes:warrior", "classes:hunter", "classes:mage_fire"]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "origins:origin",
+        "origin": "triavixlandorigins:goblin"
+      },
+      "origins": ["classes:rogue"]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "origins:origin",
+        "origin": "triavixlandorigins:tiefling"
+      },
+      "origins": ["classes:warrior", "classes:tank", "classes:berserker"]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "origins:origin",
+        "origin": "triavixlandorigins:dwarf"
+      },
+      "origins": ["classes:warrior"]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "origins:origin",
+        "origin": "triavixlandorigins:high_elf"
+      },
+      "origins": ["classes:mage_evoker", "classes:mage_nature", "classes:healer"]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "origins:origin",
+        "origin": "triavixlandorigins:ogre"
+      },
+      "origins": ["classes:tank", "classes:warrior", "classes:berserker"]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "origins:origin",
+        "origin": "triavixlandorigins:moon_elf"
+      },
+      "origins": ["classes:warrior"]
+    },
+    {
+      "condition": {
+        "type": "origins:constant",
+        "value": false
+      },
+      "origins": ["classes:paladino", "classes:spellblade"]
+    }
+  ]
+}

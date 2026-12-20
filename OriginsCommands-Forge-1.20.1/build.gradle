@@ -21,6 +21,12 @@ minecraft {
     }
 }
 dependencies { minecraft 'net.minecraftforge:forge:1.20.1-47.2.0' }
+repositories {
+    maven { url = 'https://api.modrinth.com/maven' }
+}
+dependencies {
+    compileOnly fg.deobf('maven.modrinth:origins-forge:1.20.1-1.10.0.9')
+}
 tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
 jar {
     manifest.attributes([
